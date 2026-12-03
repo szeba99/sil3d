@@ -1,0 +1,158 @@
+# Sil3D Lokalizációs Fájl — Magyar
+# További nyelvekhez egyszerűen helyezz el egy lang_<kod>.txt fájlt a projekt gyökérkönyvtárában!
+@name = Magyar
+
+app.title = Sil3D — 3D Modellezés Sziluettekkel
+
+# Menük
+menu.file = Fájl
+menu.file.new = Új projekt
+menu.file.open = Megnyitás...
+menu.file.openAutosave = Utolsó automatikus mentés megnyitása
+menu.file.save = Mentés
+menu.file.saveAs = Mentés másként...
+menu.file.exportXml = Exportálás: Sil3D XML (.xml)...
+menu.file.importMesh = 3D modell importálása (OBJ/MTL/GLTF/GLB)...
+menu.file.clearImported = Importált 3D modellek törlése
+menu.file.tutorial = Oktatóanyag (Tutorial)
+menu.file.exportObj = Exportálás: OBJ + MTL...
+menu.file.exportGltf = Exportálás: GLTF (.gltf)...
+menu.file.exportGlb = Exportálás: GLB (.glb)...
+
+menu.edit = Szerkesztés
+menu.edit.undo = Visszavonás
+menu.edit.redo = Újra
+menu.edit.cut = Alakzatok kivágása
+menu.edit.copy = Alakzatok másolása
+menu.edit.paste = Alakzatok beillesztése
+menu.edit.copySilFrom = Sziluett másolása innen
+menu.edit.pasteSilTo = Sziluett beillesztése ide
+menu.edit.fromFront = Elölnézet (Front)
+menu.edit.fromSide = Oldalnézet (Side)
+menu.edit.fromTop = Felülnézet (Top)
+menu.edit.selectAll = Összes kijelölése
+menu.edit.delete = Törlés
+menu.edit.newComponent = Új komponens létrehozása
+menu.edit.groupComponent = Kijelöltek csoportosítása komponensbe
+menu.edit.hideSelected = Kijelöltek elrejtése
+menu.edit.unhideAll = Összes megjelenítése
+
+menu.tools = Eszközök
+menu.tools.resetOrientation = Kijelölt komponens forgatásának alaphelyzetbe állítása
+menu.tools.centerView = Összes nézet középre igazítása
+menu.tools.snapToGrid = Rácsra tapadás (Shift kapcsoló)
+menu.tools.selectByArea = Kijelölés belső területre kattintva
+menu.tools.rightClickCreate = Jobb klikk üres helyre: új alkatrész
+menu.tools.toggleTestObject = Kalibrációs tesztobjektum ki/be
+
+menu.view = Nézet
+menu.view.zoomIn = Nagyítás
+menu.view.zoomOut = Kicsinyítés
+menu.view.darkMode = Sötét mód (Dark Mode)
+menu.view.showAxes = Tengelyek megjelenítése
+menu.view.showGrid = Rács megjelenítése
+menu.view.gridAtOrigin = 3D rács az origóban (Y=0)
+menu.view.showGroundLine = Talajszint vonal 2D-ben (Y=60)
+menu.view.showEdges = Élek megjelenítése
+menu.view.showPoints = Pontok megjelenítése
+menu.view.showRims = Peremek (Rims) megjelenítése
+menu.view.showWireframe = Háromszögháló (Wireframe)
+menu.view.semitransparent = Félig átlátszó
+menu.view.loadLangFile = Egyedi nyelvi fájl betöltése (.txt)...
+
+menu.help = Súgó
+menu.help.shortcuts = Gyorsbillentyűk
+menu.help.about = Névjegy
+
+# Nézet fejlécek és vízjelek
+view.top = FELÜL (TOP)
+view.front = ELÖL (FRONT)
+view.side = OLDAL (SIDE)
+view.3d = 3D
+view.deleteSilhouette = Sziluett törlése
+view.loadGuide = Referenciakép
+view.setView = Nézetre forgat
+view.mirror = Tükrözés
+view.maximize = Teljes méret
+view.restore = 4 nézet visszaállítása
+view.reset3d = 3D kamera alaphelyzet
+
+# Jobb oldalsáv — Eszközök
+panel.tools = Eszközök
+tool.pointer = Mutató (Pointer)
+tool.moveScale = Mozgatás/Méretezés
+tool.addNewPart = Új alkatrész
+tool.panView = Nézet mozgatása
+tool.setSubtraction = Kivonás beállítása
+tool.deletePart = Alkatrész törlése
+
+# Jobb oldalsáv — Alkatrész tulajdonságok
+panel.partProps = Alkatrész tulajdonságai
+prop.surfaceType = Felület típusa:
+surface.sharp = Éles (Sharp)
+surface.fullSmooth = Teljesen sima (3D)
+surface.smoothX = Simítás X tengely körül
+surface.smoothY = Simítás Y tengely körül
+surface.smoothZ = Simítás Z tengely körül
+prop.color = Szín
+prop.customColors = Egyedi színek:
+
+# Jobb oldalsáv — Komponens tulajdonságok
+panel.componentProps = Komponens tulajdonságai
+prop.componentName = Név:
+prop.world = Világ (World)
+
+# Jobb oldalsáv — Nézet és Téma
+panel.viewOptions = Nézet és Nyelv
+prop.language = Nyelv:
+prop.darkMode = Sötét téma
+
+# Állapotsor
+status.ready = 3. fázis kész — Rajzolj sziluettet legalább 2 nézetben az élő 3D CSG testhez!
+status.drawing = Rajzolás: Kattints pontokat (tartsd nyomva a Ctrl-t húzás közben az íves görbéhez! Zöld pont / Enter = lezárás).
+status.needSecondView = 1 sziluett kész — rajzold meg egy második 2D nézetben is a 3D test felépítéséhez!
+status.setSubPrompt = Kattints a cél-alkatrészre (2D-ben vagy 3D-ben), amelyből ki szeretnéd vágni (Esc = mégse).
+status.partCreated = Új alkatrész létrehozva — rajzold meg a sziluettjét legalább két 2D nézetben!
+status.undone = Visszavonva (Undo)
+status.redone = Újra végrehajtva (Redo)
+status.gridSnapOn = Rácsra tapadás: BE
+status.gridSnapOff = Rácsra tapadás: KI
+status.copiedShapes = Kijelölt alakzat(ok) vágólapra másolva
+status.pastedShapes = Alakzat(ok) beillesztve — mozgasd a Mozgatás/Méretezés eszközzel!
+status.copiedSil = Sziluett másolva innen:
+status.pastedSil = Sziluett beillesztve ide:
+status.loadedXml = Projekt betöltve:
+status.groupedComp = Kijelöltek csoportosítva újrafelhasználható komponensbe
+status.enteredComp = Komponens szerkesztése (kattints a "Világ (World)" sorra a visszalépéshez)
+status.pastedInst = Komponens-példány beillesztve (minden példány együtt frissül!)
+status.resetRot = Komponens forgatása alaphelyzetbe állítva
+prop.componentsHint = Dupla kattintás egy példányra a belső szerkesztéshez
+tut.windowTitle = Sil3D Interaktív Oktatóanyag és Példamodellek
+tut.prev = ← Előző
+tut.next = Következő →
+tut.loadStep = Kész lépés betöltése
+tut.stepOf = Lépés
+status.coords = Kurzor
+status.zoom = Nagyítás
+status.center = Középpont
+status.activeTool = Eszköz
+status.partsCount = Alkatrészek
+status.phaseNotice = Következő fázisban érkezik
+view.cancelMirror = Tükrözés kikapcsolása
+prop.snapToGrid = Rácsra tapadás (Shift)
+prop.selectByArea = Kijelölés területre kattintva
+panel.guideImage = Referenciakép beállításai
+prop.guidePos = Középpont
+prop.guideWidth = Szélesség
+prop.guideOpacity = Átlátszóság
+prop.guideOwn2D = Látszik saját 2D nézetben
+prop.guideAll2D = Látszik minden 2D nézetben
+prop.guideShow3D = Látszik 3D térben (sík)
+prop.guideRemove = Referenciakép eltávolítása
+status.savedProject = Projekt elmentve:
+status.exported = Exportálva:
+status.importedMesh = 3D modell importálva:
+status.clearedImported = Importált 3D modellek törölve
+status.loadedAutosave = Utolsó automatikus mentés betöltve
+status.noAutosave = Nincs mentett automatikus biztonsági másolat
+status.guideLoaded = Referenciakép betöltve:

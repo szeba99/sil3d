@@ -1,0 +1,158 @@
+# Sil3D Localization File — English (Default)
+# Drop any new lang_<code_name>.txt file into the project root directory to add a new language!
+@name = English
+
+app.title = Sil3D — 3D Modeling with Silhouettes
+
+# Menus
+menu.file = File
+menu.file.new = New
+menu.file.open = Open...
+menu.file.openAutosave = Open last autosave
+menu.file.save = Save
+menu.file.saveAs = Save As...
+menu.file.exportXml = Export Sil3D XML (.xml)...
+menu.file.importMesh = Import 3D Mesh (OBJ/MTL/GLTF/GLB)...
+menu.file.clearImported = Clear imported 3D meshes
+menu.file.tutorial = Show tutorial
+menu.file.exportObj = Export OBJ + MTL...
+menu.file.exportGltf = Export GLTF (.gltf)...
+menu.file.exportGlb = Export GLB (.glb)...
+
+menu.edit = Edit
+menu.edit.undo = Undo
+menu.edit.redo = Redo
+menu.edit.cut = Cut shapes
+menu.edit.copy = Copy shapes
+menu.edit.paste = Paste shapes
+menu.edit.copySilFrom = Copy silhouette from
+menu.edit.pasteSilTo = Paste silhouette to
+menu.edit.fromFront = Front view
+menu.edit.fromSide = Side view
+menu.edit.fromTop = Top view
+menu.edit.selectAll = Select All
+menu.edit.delete = Delete
+menu.edit.newComponent = Create new component
+menu.edit.groupComponent = Group selected into component
+menu.edit.hideSelected = Hide selected
+menu.edit.unhideAll = Unhide all
+
+menu.tools = Tools
+menu.tools.resetOrientation = Reset selected component orientation
+menu.tools.centerView = Center all views
+menu.tools.snapToGrid = Snap to grid (Shift toggle)
+menu.tools.selectByArea = Select by clicking inside shape
+menu.tools.rightClickCreate = Right-click empty space creates new part
+menu.tools.toggleTestObject = Toggle calibration test object
+
+menu.view = View
+menu.view.zoomIn = Zoom in
+menu.view.zoomOut = Zoom out
+menu.view.darkMode = Dark Mode
+menu.view.showAxes = Show axes
+menu.view.showGrid = Show grid
+menu.view.gridAtOrigin = Align 3D grid to origin (Y=0)
+menu.view.showGroundLine = Show ground line in 2D (Y=60)
+menu.view.showEdges = Show edges
+menu.view.showPoints = Show points
+menu.view.showRims = Show rims
+menu.view.showWireframe = Show triangles (wireframe)
+menu.view.semitransparent = Semitransparent
+menu.view.loadLangFile = Load custom language file (.txt)...
+
+menu.help = Help
+menu.help.shortcuts = Keyboard Shortcuts
+menu.help.about = About Sil3D
+
+# Viewport Headers & Watermarks
+view.top = TOP
+view.front = FRONT
+view.side = SIDE
+view.3d = 3D
+view.deleteSilhouette = Delete silhouette
+view.loadGuide = Load guide image
+view.setView = Set view
+view.mirror = Mirror
+view.maximize = Maximize view
+view.restore = Restore 4 views
+view.reset3d = Reset 3D camera
+
+# Right Sidebar — Tools
+panel.tools = Tools
+tool.pointer = Pointer
+tool.moveScale = Move/Scale
+tool.addNewPart = Add new part
+tool.panView = Pan view
+tool.setSubtraction = Set subtraction
+tool.deletePart = Delete part
+
+# Right Sidebar — Part Properties
+panel.partProps = Part properties
+prop.surfaceType = Surface type:
+surface.sharp = Sharp
+surface.fullSmooth = Fully smooth
+surface.smoothX = Smooth about X axis
+surface.smoothY = Smooth about Y axis
+surface.smoothZ = Smooth about Z axis
+prop.color = Color
+prop.customColors = Custom colors:
+
+# Right Sidebar — Component Properties
+panel.componentProps = Component properties
+prop.componentName = Name:
+prop.world = World
+
+# Right Sidebar — View & Debug
+panel.viewOptions = View & Theme
+prop.language = Language:
+prop.darkMode = Dark theme
+
+# Status Bar
+status.ready = Phase 3 Ready — Draw silhouettes in 2+ views to generate live 3D CSG solids!
+status.drawing = Drawing: Click points (hold Ctrl while moving/clicking for smooth curves! Click green start / Enter to close, Esc to cancel).
+status.needSecondView = 1 silhouette drawn — draw in a second 2D view to construct the 3D shape!
+status.setSubPrompt = Click on the border (or 3D mesh) of the target part you want to subtract from (Esc to cancel).
+status.partCreated = New part created — draw its silhouettes in at least two 2D views.
+status.undone = Undo
+status.redone = Redo
+status.gridSnapOn = Grid Snap: ON
+status.gridSnapOff = Grid Snap: OFF
+status.copiedShapes = Copied selected shape(s) to clipboard
+status.pastedShapes = Pasted shape(s) — use Move/Scale to position
+status.copiedSil = Copied silhouette from
+status.pastedSil = Pasted silhouette to
+status.loadedXml = Loaded project:
+status.groupedComp = Grouped selection into reusable component
+status.enteredComp = Editing component (click "World" in sidebar to return)
+status.pastedInst = Pasted component instance (edits sync across all instances!)
+status.resetRot = Reset selected component orientation
+prop.componentsHint = Double-click a component instance to edit its local shapes
+tut.windowTitle = Sil3D Interactive Tutorial & Examples
+tut.prev = ← Prev
+tut.next = Next →
+tut.loadStep = Load completed step
+tut.stepOf = Step
+status.coords = Cursor
+status.zoom = Zoom
+status.center = Center
+status.activeTool = Tool
+status.partsCount = Parts
+status.phaseNotice = Available in upcoming phase
+view.cancelMirror = Cancel mirror
+prop.snapToGrid = Snap to grid (Shift)
+prop.selectByArea = Click inside to select
+panel.guideImage = Reference guide image
+prop.guidePos = Center
+prop.guideWidth = Width
+prop.guideOpacity = Opacity
+prop.guideOwn2D = Show in own 2D view
+prop.guideAll2D = Show in all 2D views
+prop.guideShow3D = Show plane in 3D space
+prop.guideRemove = Remove guide image
+status.savedProject = Saved project:
+status.exported = Exported:
+status.importedMesh = Imported 3D mesh:
+status.clearedImported = Cleared imported 3D meshes
+status.loadedAutosave = Restored last autosave
+status.noAutosave = No autosave found
+status.guideLoaded = Loaded guide image:
